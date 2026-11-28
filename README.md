@@ -29,11 +29,6 @@ Several supervised classification algorithms and hyperparameter configurations w
 ---
 
 ## 🏆 Results
-| Model | Validation Accuracy | Test Accuracy | Macro F1-Score |
-| :--- | :---: | :---: | :---: |
-| Decision Tree | `[XX.XX%]` | `[XX.XX%]` | `[0.XXXX]` |
-| Random Forest | `[XX.XX%]` | `[XX.XX%]` | `[0.XXXX]` |
-| **SVM (Best Model)** | **`[XX.XX%]`** | **`[XX.XX%]`** | **`[0.XXXX]`** |
 
 > The best-performing model is serialized and saved in this repository as `best_model.pkl`.
 
